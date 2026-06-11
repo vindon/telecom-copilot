@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: https://github.com/YOUR_USERNAME/telecom-ai-copilot/security/advisories/new
+    about: Please report security vulnerabilities privately using GitHub's advisory form.
+  - name: Discussions & Ideas
+    url: https://github.com/YOUR_USERNAME/telecom-ai-copilot/discussions
+    about: For general questions, feature ideas, or discussions, please use GitHub Discussions.

@@ -1,11 +1,14 @@
 [project]
 name = "telecom-ai-copilot"
-version = "0.1.0"
-description = "Fortune-100 grade AI-powered telecom recommendation and guidance platform"
+version = "1.0.0"
+description = "Enterprise-grade, self-improving multi-agent AI system for US telecom plan & device decisions. Built with LangGraph, real-time factual research, TCO, citations, and full Claude Code automations."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 authors = [{ name = "Telecom AI Copilot Team" }]
 dependencies = []
+urls = { "Homepage" = "https://github.com/YOUR_USERNAME/telecom-ai-copilot", "Repository" = "https://github.com/YOUR_USERNAME/telecom-ai-copilot", "Issues" = "https://github.com/YOUR_USERNAME/telecom-ai-copilot/issues" }
+keywords = ["ai", "multi-agent", "langgraph", "recommendation", "telecom", "rag", "fastapi"]
 
 [tool.ruff]
 line-length = 100

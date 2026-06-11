@@ -1,7 +1,27 @@
 {
   "name": "telecom-ai-copilot",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/telecom-ai-copilot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/telecom-ai-copilot/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/telecom-ai-copilot#readme",
+  "keywords": [
+    "ai",
+    "multi-agent",
+    "langgraph",
+    "recommendation-system",
+    "telecom",
+    "rag",
+    "nextjs",
+    "fastapi",
+    "enterprise-ai"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",

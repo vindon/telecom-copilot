@@ -1,0 +1,27 @@
+# CODEOWNERS for Telecom AI Copilot
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for everything in the repo
+*       @YOUR_USERNAME
+
+# Backend / multi-agent core (critical for factual grounding & agent behavior)
+backend/app/agents/   @YOUR_USERNAME
+backend/app/tools/    @YOUR_USERNAME
+
+# Frontend UI
+frontend/             @YOUR_USERNAME
+
+# Infrastructure & deployment
+k8s/                  @YOUR_USERNAME
+terraform/            @YOUR_USERNAME
+.github/workflows/    @YOUR_USERNAME
+
+# Documentation & automations
+docs/                 @YOUR_USERNAME
+.claude/              @YOUR_USERNAME
+README.md             @YOUR_USERNAME
+CHANGELOG.md          @YOUR_USERNAME
+
+# Data / evaluation (affects recommendation quality)
+data/seed/            @YOUR_USERNAME
+evaluation/           @YOUR_USERNAME

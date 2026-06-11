@@ -1,0 +1,32 @@
+[
+  {
+    "id": "coverage-verizon-rural-montana",
+    "carrier": "Verizon",
+    "type": "coverage",
+    "zip": "59715",
+    "location": "Bozeman, MT and surrounding rural areas",
+    "5g_availability": "Excellent on highways, good in town, spotty in some mountain valleys",
+    "notes": "Consistently rated strongest rural coverage in sample data sets for Montana and most low-density states.",
+    "source_url": "https://www.verizon.com/coverage/"
+  },
+  {
+    "id": "coverage-tmobile-miami",
+    "carrier": "T-Mobile",
+    "type": "coverage",
+    "zip": "33101",
+    "location": "Miami metro + South Florida",
+    "5g_availability": "Outstanding in urban and suburban areas. Very fast mmWave + mid-band in city.",
+    "notes": "One of T-Mobile's strongest markets. Excellent capacity.",
+    "source_url": "https://www.t-mobile.com/coverage/"
+  },
+  {
+    "id": "coverage-att-national",
+    "carrier": "AT&T",
+    "type": "coverage",
+    "zip": "00000",
+    "location": "National (general)",
+    "5g_availability": "Very good in most populated areas. Competitive with Verizon in many rural counties.",
+    "notes": "FirstNet (first responder) network often provides extra priority and coverage for eligible users.",
+    "source_url": "https://www.att.com/maps/wireless-coverage.html"
+  }
+]

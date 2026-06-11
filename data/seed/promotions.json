@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tmobile-iphone-17-pro-on-us-2026",
+    "carrier": "T-Mobile",
+    "type": "promotion",
+    "title": "iPhone 17 Pro On Us (visible)",
+    "description": "iPhone 17 Pro on us (up to $1100) with trade-in or new line on Experience Beyond or higher visible plan. 24 monthly bill credits. Any condition trade often qualifies.",
+    "applies_to": ["iphone-17-pro-256"],
+    "requires_plan": ["tmobile-experience-beyond"],
+    "min_trade_value": 0,
+    "stackable_with": [],
+    "expiration": "2026-06-30",
+    "eligibility_tags": ["general"],
+    "notes": "Visible public offer. Credits stop if you leave early. Taxes on full retail at purchase.",
+    "source_url": "https://www.t-mobile.com/offers",
+    "active": true,
+    "last_verified": "2026-06-11",
+    "credit_months": 24
+  },
+  {
+    "id": "verizon-multiple-phones-on-us-2026",
+    "carrier": "Verizon",
+    "type": "promotion",
+    "title": "4 phones for $0 or big credits (visible)",
+    "description": "Multiple iPhone 17 / Galaxy S26 series on us or $1000+ off with new lines on Unlimited Welcome/Plus/Ultimate + Auto Pay. 3-year price lock on current visible plans.",
+    "applies_to": ["iphone-17-pro-256", "galaxy-s26-ultra-512"],
+    "requires_plan": ["verizon-unlimited-welcome", "verizon-unlimited-plus"],
+    "min_trade_value": 0,
+    "stackable_with": ["trade-in"],
+    "expiration": "2026-06-30",
+    "eligibility_tags": ["general"],
+    "notes": "Visible public deal. No trade-in needed for some 'on us' offers. Taxes & fees extra.",
+    "source_url": "https://www.verizon.com/deals/",
+    "active": true,
+    "last_verified": "2026-06-11",
+    "credit_months": 36
+  }
+]

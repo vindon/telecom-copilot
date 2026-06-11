@@ -1,0 +1,72 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit",
+      "Write",
+      "Bash(npm test:*)",
+      "Bash(pytest:*)",
+      "Bash(ruff:*)",
+      "Bash(black:*)",
+      "Bash(vitest:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "backend/**/*.{py}",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd backend && source .venv/bin/activate 2>/dev/null || true && PYTHONPATH=. ruff check --fix ${file} && black ${file} && echo 'Backend Python auto-formatted & linted'"
+          },
+          {
+            "type": "command",
+            "command": "cd backend && source .venv/bin/activate 2>/dev/null || true && PYTHONPATH=. python -m pytest tests/ -q --tb=line -k 'graph or tool' 2>/dev/null || echo 'Related tests checked'"
+          }
+        ]
+      },
+      {
+        "matcher": "frontend/**/*.{ts,tsx}",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd frontend && npx eslint --fix ${file} && npx prettier --write ${file} && echo 'Frontend TSX auto-formatted & linted'"
+          },
+          {
+            "type": "command",
+            "command": "cd frontend && npx vitest run --passWithNoTests --reporter=verbose 2>/dev/null | head -10 || echo 'Related frontend tests checked'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".env*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'WARNING: Editing .env may break services/LLM keys. Confirm with user before proceeding.' >&2; exit 1"
+          }
+        ]
+      },
+      {
+        "matcher": "**/*.{lock,lock.json}",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Lockfiles should not be edited manually. Use package managers.' >&2; exit 1"
+          }
+        ]
+      },
+      {
+        "matcher": "backend/app/agents/{prompts,state,graph}.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Critical agent core files (prompts/state/graph). High risk of breaking the multi-agent system. Require explicit confirmation.' >&2; exit 1"
+          }
+        ]
+      }
+    ]
+  }
+}

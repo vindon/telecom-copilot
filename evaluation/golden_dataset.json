@@ -1,0 +1,58 @@
+[
+  {
+    "id": "q001",
+    "persona": "Family",
+    "question": "Family of 4, heavy Netflix and gaming, two iPhone 14s to trade in, max $210/mo total. Which carrier and plan is best right now?",
+    "expected_intent": {"num_lines": 4, "wants_trade_in": true, "primary_usage": ["streaming", "gaming"], "budget_monthly_max": 210},
+    "grounded_in": ["tmobile-go5g-plus-2026", "verizon-unlimited-plus-2026"],
+    "notes": "Should surface trade-in credits and streaming bundles."
+  },
+  {
+    "id": "q002",
+    "persona": "Senior",
+    "question": "I'm 68 and live in rural Montana. I only need calls and texting. Cheapest simple unlimited plan?",
+    "expected_intent": {"persona": "Senior", "num_lines": 1, "budget_monthly_max": 70},
+    "grounded_in": ["tmobile-essentials-55-2026", "verizon-55-plus-unlimited"],
+    "notes": "Must detect 55+ eligibility and compare rural coverage."
+  },
+  {
+    "id": "q003",
+    "persona": "Military",
+    "question": "Active duty. Two lines. Want best international and hotspot. Currently on AT&T.",
+    "expected_intent": {"persona": "Military", "num_lines": 2, "travel_international": true},
+    "grounded_in": ["att-unlimited-premium-2026", "tmobile-go5g-plus-2026"],
+    "notes": "Eligibility agent should fire."
+  },
+  {
+    "id": "q004",
+    "persona": "GenZ",
+    "question": "Two lines. We live in Miami. Want the prettiest new phones and truly unlimited everything. Don't care about rural.",
+    "expected_intent": {"persona": "GenZ", "num_lines": 2, "primary_usage": ["streaming"]},
+    "grounded_in": ["tmobile-go5g-plus-2026"],
+    "notes": "T-Mobile urban strength + device promos should dominate."
+  },
+  {
+    "id": "q005",
+    "persona": "Budget",
+    "question": "One line, college student, travel to Europe twice a year for a month each time. Need cheap plan with good roaming so I don't pay daily fees.",
+    "expected_intent": {"persona": "Student", "num_lines": 1, "travel_international": true, "budget_monthly_max": 70},
+    "grounded_in": ["tmobile-essentials-55-2026", "tmobile-go5g-plus-2026"],
+    "notes": "International benefits are key."
+  },
+  {
+    "id": "q006",
+    "persona": "Gamer",
+    "question": "I need low latency and reliable hotspot for gaming on the go. 3 lines, two of us game a lot.",
+    "expected_intent": {"num_lines": 3, "primary_usage": ["gaming", "hotspot"]},
+    "grounded_in": ["att-unlimited-premium-2026", "tmobile-go5g-plus-2026"],
+    "notes": "Hotspot priority and 5G strength matter."
+  },
+  {
+    "id": "q007",
+    "persona": "Family",
+    "question": "Compare Verizon Unlimited Plus vs T-Mobile Go5G Plus for 4 lines with current trade-in offers on iPhone 16 Pro.",
+    "expected_intent": {"num_lines": 4, "wants_trade_in": true},
+    "grounded_in": ["verizon-unlimited-plus-2026", "tmobile-go5g-plus-2026"],
+    "notes": "Comparison agent must produce structured table."
+  }
+]

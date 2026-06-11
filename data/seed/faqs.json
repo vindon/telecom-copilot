@@ -1,0 +1,29 @@
+[
+  {
+    "id": "faq-can-i-bring-my-number",
+    "type": "faq",
+    "question": "Can I keep my phone number when switching carriers?",
+    "answer": "Yes. All three major carriers support number porting. You will need your account number and PIN/port-out password from your current carrier. The process usually completes in a few hours to one business day.",
+    "category": "switching",
+    "eligibility_tags": ["general"],
+    "source_url": "https://www.fcc.gov/consumers/guides/porting-keeping-your-phone-number-when-you-change-providers"
+  },
+  {
+    "id": "faq-taxes-on-free-lines",
+    "type": "faq",
+    "question": "Do I pay taxes on 'free' lines or phones?",
+    "answer": "Yes. Promotional bill credits cover the device or line cost, but you are still responsible for taxes and regulatory fees on the full retail value at time of purchase in most states. The free line itself usually incurs taxes on the service.",
+    "category": "billing",
+    "eligibility_tags": ["general"],
+    "source_url": "https://www.t-mobile.com/support/billing/"
+  },
+  {
+    "id": "faq-senior-discount-proof",
+    "type": "faq",
+    "question": "What proof do I need for 55+ or senior plans?",
+    "answer": "Carriers typically accept a government-issued ID showing date of birth. Some use AARP membership or third-party verification services. You can usually complete this online or in store during activation.",
+    "category": "eligibility",
+    "eligibility_tags": ["55plus"],
+    "source_url": "https://www.verizon.com/support/senior-plans/"
+  }
+]

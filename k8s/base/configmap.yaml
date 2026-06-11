@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: telecom-copilot-config
+data:
+  APP_ENV: "production"
+  VECTOR_DB: "pinecone"
+  LOG_LEVEL: "INFO"
+  LANGCHAIN_TRACING_V2: "true"
+  LANGCHAIN_PROJECT: "telecom-ai-copilot"
+  RATE_LIMIT_PER_MINUTE: "120"

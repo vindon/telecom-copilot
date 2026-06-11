@@ -1,0 +1,30 @@
+[
+  {
+    "id": "verizon-trade-iphone-14-2026",
+    "carrier": "Verizon",
+    "device_traded": "iPhone 14 (good condition)",
+    "max_credit": 400,
+    "requires_plan": "verizon-unlimited-plus",
+    "payout_method": "Instant or one-time credit + remainder as 36 mo bill credits on visible plans",
+    "early_exit_penalty": "remaining promo credits forfeited",
+    "eligibility_tags": ["general"],
+    "notes": "Visible plan trade values. Higher on Ultimate. Check exact quote.",
+    "source_url": "https://www.verizon.com/trade-in/",
+    "active": true,
+    "last_verified": "2026-06-11"
+  },
+  {
+    "id": "tmobile-any-condition-trade-2026",
+    "carrier": "T-Mobile",
+    "device_traded": "Any working smartphone",
+    "max_credit": 800,
+    "requires_plan": "tmobile-experience-beyond",
+    "payout_method": "Instant portion + 24 mo bill credits for promo balance",
+    "early_exit_penalty": "remaining credits forfeited",
+    "eligibility_tags": ["general"],
+    "notes": "Visible promos often work with any condition trade-ins on flagship devices.",
+    "source_url": "https://www.t-mobile.com/devices/phone-trade-in",
+    "active": true,
+    "last_verified": "2026-06-11"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@context7/mcp-server"],
+      "description": "Live documentation for Next.js 15, React, LangChain/LangGraph, FastAPI, Pydantic – essential for maintaining the agentic research, graph, and UI without hallucinations."
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp"],
+      "description": "Browser automation for E2E QA of the chat UI, onboarding flows, recommendation cards, and real-time research results. Complements vitest for fullstack quality."
+    }
+  }
+}

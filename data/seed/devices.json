@@ -1,0 +1,68 @@
+[
+  {
+    "id": "iphone-17-pro-256",
+    "brand": "Apple",
+    "model": "iPhone 17 Pro 256GB",
+    "type": "device",
+    "storage": "256GB",
+    "colors": ["Desert Titanium", "Natural Titanium", "Black Titanium"],
+    "release_year": 2026,
+    "msrp": 1199,
+    "current_deal_price": 999,
+    "trade_in_values": {
+      "iphone_14": 400,
+      "iphone_13": 250,
+      "galaxy_s23": 300
+    },
+    "carrier_availability": ["Verizon", "T-Mobile", "AT&T"],
+    "key_specs": "A19 Pro, advanced camera, excellent modem, USB-C",
+    "best_for": ["photography", "performance", "ecosystem"],
+    "notes": "Current flagship visible promo target. Often 'on us' or $1000+ off with trade/new line on higher visible plans.",
+    "effective_date": "2026-06-01",
+    "source_url": "https://www.apple.com/iphone-17-pro/",
+    "active": true
+  },
+  {
+    "id": "galaxy-s26-ultra-512",
+    "brand": "Samsung",
+    "model": "Galaxy S26 Ultra 512GB",
+    "type": "device",
+    "storage": "512GB",
+    "colors": ["Titanium Gray", "Titanium Black"],
+    "release_year": 2026,
+    "msrp": 1299,
+    "current_deal_price": 1099,
+    "trade_in_values": {
+      "iphone_14": 380,
+      "galaxy_s23": 350
+    },
+    "carrier_availability": ["Verizon", "T-Mobile", "AT&T"],
+    "key_specs": "Snapdragon 8 Elite successor, 200MP, S Pen, top display",
+    "best_for": ["power users", "S Pen", "zoom"],
+    "notes": "Visible promos frequently $1100 off or on us with trade on premium visible plans (Verizon Ultimate, T-Mobile Beyond).",
+    "effective_date": "2026-06-01",
+    "source_url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+    "active": true
+  },
+  {
+    "id": "iphone-14-128",
+    "brand": "Apple",
+    "model": "iPhone 14 128GB",
+    "type": "device",
+    "storage": "128GB",
+    "colors": ["Midnight", "Starlight"],
+    "release_year": 2022,
+    "msrp": 799,
+    "current_deal_price": 429,
+    "trade_in_values": {
+      "iphone_14": 0
+    },
+    "carrier_availability": ["Verizon", "T-Mobile", "AT&T"],
+    "key_specs": "Still solid in 2026",
+    "best_for": ["budget upgrade trade"],
+    "notes": "Common trade-in device. Visible promos often give good credit even for older models on higher plans.",
+    "effective_date": "2026-04-01",
+    "source_url": "https://www.apple.com/",
+    "active": true
+  }
+]

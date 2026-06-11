@@ -1,0 +1,16 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telecom-copilot-backend
+spec:
+  replicas: 1
+  template:
+    spec:
+      containers:
+        - name: backend
+          image: telecom-copilot-backend:dev
+          env:
+            - name: VECTOR_DB
+              value: "chroma"
+            - name: APP_ENV
+              value: "development"
